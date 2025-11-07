@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe de Teleprocesos - Protocolos y Medios de Transisión</title>
+    <style>
+        /* Estilos generales */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        
+        body {
+            background-color: #ffffff;
+            color: #000000;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 210mm; /* Tamaño A4 */
+            margin: 0 auto;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            min-height: 297mm; /* Altura A4 */
+        }
+        
+        /* Encabezados */
+        h1, h2, h3, h4 {
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        
+        h1 {
+            font-size: 18pt;
+            text-align: center;
+            margin-top: 30px;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+        }
+        
+        h2 {
+            font-size: 14pt;
+            border-bottom: 1px solid #000;
+            padding-bottom: 5px;
+        }
+        
+        h3 {
+            font-size: 12pt;
+            margin-left: 10px;
+        }
+        
+        /* Párrafos y texto */
+        p {
+            margin-bottom: 10px;
+            text-align: justify;
+            font-size: 11pt;
+        }
+        
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 5px;
+            font-size: 11pt;
+        }
+        
+        /* Tablas */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 10pt;
+        }
+        
+        th, td {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: left;
+            vertical-align: top;
+        }
+        
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+        
+        /* Índice */
+        .indice {
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px solid #000;
+        }
+        
+        .indice h2 {
+            border-bottom: none;
+            text-align: center;
+        }
+        
+        .indice ul {
+            list-style-type: none;
+            margin-left: 0;
+        }
+        
+        .indice li {
+            margin-bottom: 8px;
+        }
+        
+        .indice a {
+            color: #000;
+            text-decoration: none;
+        }
+        
+        .indice a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Encabezado y pie de página */
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #000;
+            padding-bottom: 10px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            border-top: 1px solid #000;
+            padding-top: 10px;
+            font-size: 10pt;
+        }
+        
+        /* Elementos destacados */
+        .destacado {
+            background-color: #f9f9f9;
+            border-left: 3px solid #000;
+            padding: 10px 15px;
+            margin: 15px 0;
+        }
+        
+        /* Referencias */
+        .referencias {
+            margin-top: 30px;
+            font-size: 10pt;
+        }
+        
+        .referencias h2 {
+            border-bottom: none;
+            text-align: center;
+        }
+        
+        /* Saltos de página */
+        .page-break {
+            page-break-before: always;
+        }
+        
+        /* Numeración de páginas */
+        @media print {
+            body {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <p>Jesus peña</p>
+        <p>31495853</p>
+        <h1>INFORME DE TELEPROCESOS</h1>
+        <p><strong>Protocolos Modernos, Medios de Transmisión y Comparación con Tecnologías Actuales</strong></p>
+    </div>
+
+    <div class="indice">
+        <h2>ÍNDICE</h2>
+        <ul>
+            <li><a href="#introduccion">1. Introducción</a></li>
+            <li><a href="#protocolos">2. Protocolos Modernos</a>
+                <ul>
+                    <li><a href="#pilares">2.1. Pilares Fundamentales: TCP/IP</a></li>
+                    <li><a href="#aplicacion">2.2. Protocolos de Capa de Aplicación Modernos</a></li>
+                </ul>
+            </li>
+            <li><a href="#medios">3. Medios de Transmisión</a>
+                <ul>
+                    <li><a href="#guiados">3.1. Medios Guiados (Cableados)</a></li>
+                    <li><a href="#no-guiados">3.2. Medios No Guiados (Inalámbricos)</a></li>
+                </ul>
+            </li>
+            <li><a href="#comparacion">4. Comparación con Tecnologías Actuales</a></li>
+        </ul>
+    </div>
+
+    <div id="introduccion">
+        <h2>1. Introducción</h2>
+        <p>El campo de los teleprocesos ha experimentado una evolución significativa desde sus inicios, transformándose desde sistemas básicos de transmisión de datos hacia infraestructuras complejas que soportan la digitalización global actual. Este informe analiza los protocolos modernos, medios de transmisión y realiza una comparación exhaustiva con las tecnologías actuales, proporcionando una visión completa del estado del arte en telecomunicaciones.</p>
+        
+        <p>La materia de teleprocesos abarca el estudio de la transmisión de datos a distancia, incluyendo los protocolos, medios físicos y tecnologías que hacen posible la comunicación entre sistemas informáticos. En la actualidad, este campo es fundamental para entender el funcionamiento de Internet, las redes empresariales y las comunicaciones móviles.</p>
+        
+        <div class="destacado">
+            <p><strong>Nota:</strong> La evolución de los teleprocesos ha estado marcada por la transición desde redes conmutadas por circuito hacia arquitecturas basadas en IP, permitiendo una convergencia de servicios y una mayor eficiencia en la utilización de los recursos de red.</p>
+        </div>
+    </div>
+
+    <div id="protocolos">
+        <h2>2. Protocolos Modernos</h2>
+        <p>Los protocolos de comunicación constituyen el conjunto de reglas y estándares que permiten la interacción entre dispositivos en una red. Han evolucionado desde formatos simples y propietarios hacia suites complejas y estandarizadas que soportan las comunicaciones globales actuales.</p>
+        
+        <div id="pilares">
+            <h3>2.1. Pilares Fundamentales: TCP/IP</h3>
+            <p>Aunque el modelo TCP/IP no es reciente, continúa siendo la base fundamental sobre la que se construyen la mayoría de los protocolos modernos:</p>
+            <ul>
+                <li><strong>TCP (Protocolo de Control de Transmisión):</strong> Protocolo orientado a la conexión que garantiza la entrega confiable de paquetes mediante mecanismos de acknowledgment y retransmisión. Es fundamental para aplicaciones como la web, correo electrónico y transferencia de archivos.</li>
+                <li><strong>IP (Protocolo de Internet):</strong> Se encarga del direccionamiento lógico y el routing de paquetes a través de las redes, asegurando que la información llegue a su destino correcto.</li>
+            </ul>
+        </div>
+        
+        <div id="aplicacion">
+            <h3>2.2. Protocolos de Capa de Aplicación Modernos</h3>
+            <p>Estos protocolos son los más visibles para los usuarios finales y las aplicaciones, habiendo experimentado importantes evoluciones en los últimos años:</p>
+            
+            <h4>HTTP/2 y HTTP/3</h4>
+            <ul>
+                <li><strong>HTTP/2:</strong> Introduce mejoras significativas sobre HTTP/1.1, como la multiplexación (múltiples solicitudes/respuestas en una misma conexión), compresión de cabeceras (HPACK) y priorización de recursos, reduciendo considerablemente la latencia.</li>
+                <li><strong>HTTP/3:</strong> Representa un avance revolucionario al reemplazar TCP por QUIC (basado en UDP). Ofrece conexiones más rápidas, especialmente útiles en redes móviles, con seguridad integrada por defecto (TLS 1.3) y recuperación más eficiente de la pérdida de paquetes.</li>
+            </ul>
+            
+            <h4>MQTT (Message Queuing Telemetry Transport)</h4>
+            <p>Protocolo ligero de publicación/suscripción, diseñado específicamente para el Internet de las Cosas (IoT). Su arquitectura minimalista lo hace ideal para dispositivos con recursos limitados y redes inestables, constituyendo el estándar para comunicación máquina-a-máquina (M2M).</p>
+            
+            <h4>gRPC (Google Remote Procedure Call)</h4>
+            <p>Framework moderno de llamadas a procedimientos remotos que utiliza HTTP/2 como transporte y Protocol Buffers (Protobuf) como formato de serialización. Su eficiencia y alto rendimiento lo han posicionado como una solución popular para arquitecturas de microservicios y comunicación entre servicios backend.</p>
+            
+            <h4>WebRTC (Web Real-Time Communication)</h4>
+            <p>Estándar abierto que permite comunicación de audio, video y datos en tiempo real directamente entre navegadores o aplicaciones, sin necesidad de plugins adicionales. Es la base tecnológica de aplicaciones de videoconferencia como Google Meet y Zoom.</p>
+            
+            <h4>QUIC (Quick UDP Internet Connections)</h4>
+            <p>Protocolo de transporte sobre UDP que reduce la latencia al combinar el handshake de conexión y cifrado. Como componente central de HTTP/3, ofrece ventajas significativas en velocidad y seguridad comparado con la combinación tradicional TCP+TLS.</p>
+        </div>
+    </div>
+
+    <div id="medios">
+        <h2>3. Medios de Transmisión</h2>
+        <p>Los medios de transmisión constituyen el canal físico a través del cual viajan los datos. Su evolución ha permitido el aumento exponencial en velocidad y capacidad de las redes modernas.</p>
+        
+        <div id="guiados">
+            <h3>3.1. Medios Guiados (Cableados)</h3>
+            
+            <h4>Fibra Óptica (FTTH / FTTA)</h4>
+            <p>Considerado el medio por excelencia para el backbone de Internet y acceso de última milla, la fibra óptica transmite datos utilizando pulsos de luz, lo que le confiere ventajas significativas:</p>
+            <ul>
+                <li><strong>Ancho de banda enorme:</strong> Soporta velocidades de Gbps y Terabits.</li>
+                <li><strong>Baja atenuación:</strong> Permite transmisiones a largas distancias sin necesidad de repetidores frecuentes.</li>
+                <li><strong>Inmunidad a interferencias electromagnéticas:</strong> Mayor confiabilidad en entornos industriales.</li>
+                <li><strong>Seguridad:</strong> Dificultad para interceptar la señal físicamente sin detección.</li>
+            </ul>
+            <p><strong>Tecnologías asociadas:</strong> GPON (Gigabit Passive Optical Network) se ha establecido como estándar para despliegues residenciales y empresariales.</p>
+            
+            <h4>Cable de Cobre Mejorado</h4>
+            <p>A pesar de la predominancia de la fibra óptica, el cobre continúa evolucionando:</p>
+            <ul>
+                <li><strong>Ethernet (Categoría 6, 6A, 8):</strong> Sigue siendo la base de las redes de área local (LAN). La categoría 6A soporta 10 Gbps hasta 100 metros, esencial para centros de datos y oficinas modernas.</li>
+                <li><strong>DSL de Nueva Generación (G.fast):</strong> Tecnología que lleva el cobre telefónico tradicional a sus límites, ofreciendo hasta 1 Gbps en distancias cortas, útil para desplegar "fibra virtual" en edificios existentes.</li>
+            </ul>
+        </div>
+        
+        <div id="no-guiados">
+            <h3>3.2. Medios No Guiados (Inalámbricos)</h3>
+            
+            <h4>Wi-Fi 6 y Wi-Fi 6E (802.11ax)</h4>
+            <p>La evolución del Wi-Fi se centra no solo en incrementar la velocidad, sino en mejorar la eficiencia en entornos congestionados:</p>
+            <ul>
+                <li><strong>OFDMA (Orthogonal Frequency-Division Multiple Access):</strong> Permite atender múltiples dispositivos simultáneamente.</li>
+                <li><strong>MU-MIMO bidireccional:</strong> Mejora la capacidad de comunicación simultánea con múltiples dispositivos.</li>
+                <li><strong>Target Wake Time:</strong> Reduce el consumo energético en dispositivos IoT.</li>
+                <li><strong>Wi-Fi 6E:</strong> Incorpora la banda de 6 GHz, liberando espectro y reduciendo interferencias.</li>
+            </ul>
+            
+            <h4>5G (y el futuro 6G)</h4>
+            <p>La quinta generación de redes móviles representa un cambio paradigmático que trasciende las comunicaciones para smartphones:</p>
+            <ul>
+                <li><strong>eMBB (Enhanced Mobile Broadband):</strong> Velocidades de multi-Gbps para aplicaciones de banda ancha.</li>
+                <li><strong>mMTC (Massive Machine-Type Communications):</strong> Conectividad para densidades extremas de dispositivos IoT (hasta 1 millón por km²).</li>
+                <li><strong>URLLC (Ultra-Reliable Low-Latency Communications):</strong> Latencia por debajo de 1 ms, crítico para aplicaciones como cirugía remota, vehículos autónomos y control industrial.</li>
+            </ul>
+            
+            <h4>Comunicaciones por Satélite (LEO - Órbita Terrestre Baja)</h4>
+            <p>Constelaciones como Starlink (SpaceX) y Project Kuiper (Amazon) están revolucionando el acceso a Internet global:</p>
+            <ul>
+                <li>Miles de satélites en órbita baja (500-2,000 km)</li>
+                <li>Baja latencia (20-40 ms) comparable a conexiones terrestres</li>
+                <li>Cobertura global, incluyendo áreas remotas e inhóspitas</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="comparacion">
+        <h2>4. Comparación con Tecnologías Actuales</h2>
+        <p>La siguiente tabla presenta un análisis comparativo entre las tecnologías clásicas estudiadas tradicionalmente en teleprocesos y las tecnologías modernas predominantes en la actualidad:</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Característica</th>
+                    <th>Tecnologías "Clásicas" (Ayer)</th>
+                    <th>Tecnologías "Modernas" (Hoy)</th>
+                    <th>Impacto/Ventaja</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Paradigma de Red</strong></td>
+                    <td>Redes conmutadas por circuito (ej. RDSI), centralizadas</td>
+                    <td>Redes basadas en IP (conmutación de paquetes), arquitecturas descentralizadas y en la nube</td>
+                    <td>Flexibilidad, escalabilidad y resiliencia. Los servicios no dependen de un solo punto de falla</td>
+                </tr>
+                <tr>
+                    <td><strong>Velocidad/Ancho de Banda</strong></td>
+                    <td>Kbps a Mbps (ej. Módem 56k, ADSL2+)</td>
+                    <td>Mbps a Gbps (Fibra, 5G, Wi-Fi 6)</td>
+                    <td>Habilita aplicaciones ricas en datos: streaming 4K/8K, cloud gaming, realidad virtual</td>
+                </tr>
+                <tr>
+                    <td><strong>Latencia</strong></td>
+                    <td>Alta (cientos de ms), no era un factor crítico</td>
+                    <td>Extremadamente baja (&lt;10 ms en 5G, fibra)</td>
+                    <td>Habilita el tiempo real: juegos online, trading algorítmico, telemedicina</td>
+                </tr>
+                <tr>
+                    <td><strong>Medio Principal</strong></td>
+                    <td>Cobre (par trenzado telefónico, coaxial)</td>
+                    <td>Fibra Óptica (backbone/acceso) + Radiofrecuencia Avanzada (Wi-Fi 6, 5G)</td>
+                    <td>Capacidad y confiabilidad. La fibra es el "rey" indiscutible para capacidad pura</td>
+                </tr>
+                <tr>
+                    <td><strong>Protocolos</strong></td>
+                    <td>X.25, Frame Relay, ATM. Protocolos complejos con overhead para redes poco confiables</td>
+                    <td>TCP/IP optimizado (QUIC), HTTP/2/3, MQTT, gRPC. Protocolos más simples, eficientes y seguros por defecto</td>
+                    <td>Eficiencia y seguridad. Menos overhead, más datos útiles. La encriptación (TLS) es ahora la norma</td>
+                </tr>
+                <tr>
+                    <td><strong>Tipo de Tráfico</strong></td>
+                    <td>Principalmente voz y datos (texto, archivos)</td>
+                    <td>Datos, Voz sobre IP (VoIP), Video de Alta Definición, IoT, Tráfico en Tiempo Real</td>
+                    <td>Convergencia. Una sola red (IP) para todos los servicios</td>
+                </tr>
+                <tr>
+                    <td><strong>Gestión y Control</strong></td>
+                    <td>Manual, basado en hardware, configuraciones estáticas</td>
+                    <td>SDN (Redes Definidas por Software) y NFV (Virtualización de Funciones de Red)</td>
+                    <td>Agilidad y automatización. Se pueden crear y configurar redes virtuales en minutos, no días</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="destacado">
+            <p><strong>Análisis:</strong> La evolución tecnológica ha transformado fundamentalmente el paradigma de las telecomunicaciones, desplazándose desde arquitecturas rígidas y especializadas hacia infraestructuras flexibles, convergentes y definidas por software que permiten una adaptación dinámica a los requerimientos cambiantes de aplicaciones y usuarios.</p>
+        </div>
+    </div>
+
+
+
+    <div class="footer">
+        <p>© 2025 - PEÑAHUB - Todos los derechos reservados</p>
+
+    </div>
+
+</body>
+</html>
